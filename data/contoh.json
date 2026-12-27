@@ -1,0 +1,98 @@
+{
+ "contoh": true,
+ "klinik": "Klinik Contoh",
+ "cabang": "Data karangan",
+ "rab": 400000000,
+ "mulai_bagi_hasil": "2031-01",
+ "dividen_tetap": [
+  10000000,
+  10000000,
+  0
+ ],
+ "grup": "Grup A",
+ "investor": [
+  {
+   "nama": "Investor A",
+   "keterangan": "(Anggota)",
+   "saham_permil": 250,
+   "modal_dihitung": false,
+   "catatan": null
+  },
+  {
+   "nama": "Investor B",
+   "keterangan": null,
+   "saham_permil": 250,
+   "modal_dihitung": true,
+   "catatan": null
+  },
+  {
+   "nama": "Investor C",
+   "keterangan": null,
+   "saham_permil": 500,
+   "modal_dihitung": true,
+   "catatan": "Contoh catatan investor."
+  }
+ ],
+ "anggota": [
+  {
+   "nama": "Satu",
+   "modal": 60000000
+  },
+  {
+   "nama": "Dua",
+   "modal": 40000000
+  }
+ ],
+ "info": [
+  "Semua nama dan angka di sini karangan."
+ ],
+ "catatan": [
+  {
+   "tahun": 2030,
+   "bulan": [
+    3
+   ],
+   "isi": "Contoh catatan laporan."
+  }
+ ],
+ "harapan": {
+  "jumlah_laporan": 18,
+  "total_investor": [
+   183675000,
+   183675000,
+   127350000
+  ],
+  "total_anggota": [
+   110205000,
+   73470000
+  ],
+  "pendapatan": 1944000000,
+  "total_pendapatan": 1944000000,
+  "noi": 821000000,
+  "manager_fee": 82100000,
+  "bep_grup": [
+   "2030-10",
+   10
+  ]
+ },
+ "laporan": [
+  { "bulan": "2030-01", "pendapatan": 100000000, "total_pendapatan": 100000000, "hpp": 20000000, "biaya": 40000000, "noi": 40000000, "manager_fee": 4000000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-02", "pendapatan": 108000000, "total_pendapatan": 108000000, "hpp": 21000000, "biaya": 41000000, "noi": 46000000, "manager_fee": 4600000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-03", "pendapatan": 116000000, "total_pendapatan": 116000000, "hpp": 22000000, "biaya": 42000000, "noi": 52000000, "manager_fee": 5200000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-04", "pendapatan": 104000000, "total_pendapatan": 104000000, "hpp": 20000000, "biaya": 43000000, "noi": 41000000, "manager_fee": 4100000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-05", "pendapatan": 112000000, "total_pendapatan": 112000000, "hpp": 21000000, "biaya": 40000000, "noi": 51000000, "manager_fee": 5100000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-06", "pendapatan": 100000000, "total_pendapatan": 100000000, "hpp": 22000000, "biaya": 41000000, "noi": 37000000, "manager_fee": 3700000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-07", "pendapatan": 108000000, "total_pendapatan": 108000000, "hpp": 20000000, "biaya": 42000000, "noi": 46000000, "manager_fee": 4600000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-08", "pendapatan": 116000000, "total_pendapatan": 116000000, "hpp": 21000000, "biaya": 43000000, "noi": 52000000, "manager_fee": 5200000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-09", "pendapatan": 104000000, "total_pendapatan": 104000000, "hpp": 22000000, "biaya": 40000000, "noi": 42000000, "manager_fee": 4200000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-10", "pendapatan": 112000000, "total_pendapatan": 112000000, "hpp": 20000000, "biaya": 41000000, "noi": 51000000, "manager_fee": 5100000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-11", "pendapatan": 100000000, "total_pendapatan": 100000000, "hpp": 21000000, "biaya": 42000000, "noi": 37000000, "manager_fee": 3700000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2030-12", "pendapatan": 108000000, "total_pendapatan": 108000000, "hpp": 22000000, "biaya": 43000000, "noi": 43000000, "manager_fee": 4300000, "dividen": [ 10000000, 10000000, 0 ] },
+    { "bulan": "2031-01", "pendapatan": 116000000, "total_pendapatan": 116000000, "hpp": 20000000, "biaya": 40000000, "noi": 56000000, "manager_fee": 5600000, "dividen": [ 12600000, 12600000, 25200000 ] },
+    { "bulan": "2031-02", "pendapatan": 104000000, "total_pendapatan": 104000000, "hpp": 21000000, "biaya": 41000000, "noi": 42000000, "manager_fee": 4200000, "dividen": [ 9450000, 9450000, 18900000 ] },
+    { "bulan": "2031-03", "pendapatan": 112000000, "total_pendapatan": 112000000, "hpp": 22000000, "biaya": 42000000, "noi": 48000000, "manager_fee": 4800000, "dividen": [ 10800000, 10800000, 21600000 ] },
+    { "bulan": "2031-04", "pendapatan": 100000000, "total_pendapatan": 100000000, "hpp": 20000000, "biaya": 43000000, "noi": 37000000, "manager_fee": 3700000, "dividen": [ 8325000, 8325000, 16650000 ] },
+    { "bulan": "2031-05", "pendapatan": 108000000, "total_pendapatan": 108000000, "hpp": 21000000, "biaya": 40000000, "noi": 47000000, "manager_fee": 4700000, "dividen": [ 10575000, 10575000, 21150000 ] },
+    { "bulan": "2031-06", "pendapatan": 116000000, "total_pendapatan": 116000000, "hpp": 22000000, "biaya": 41000000, "noi": 53000000, "manager_fee": 5300000, "dividen": [ 11925000, 11925000, 23850000 ] }
+   ]
+}
