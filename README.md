@@ -15,7 +15,7 @@ Data ikut tertanam di hasil build, jadi siapa pun yang bisa membuka situsnya bis
 ## Menambah laporan bulan baru
 
 1. Tambahkan bulan itu di bagian `laporan`, dan perbarui angka di `harapan` dari hitungan terpisah.
-2. Simpan JSON-nya ke variabel `DATA_DIVIDEN` di Vercel, lalu **Redeploy**.
+2. Simpan JSON-nya ke variabel `DATA_DIVIDEN` di Vercel (**Settings → Environment Variables**, lingkungan Production), lalu **Redeploy**. Build pratinjau tanpa variabel ini memakai data contoh.
 
 Proyek Vercel memakai `app` sebagai Root Directory, dan pengaturannya ada di `app/vercel.json`.
 
