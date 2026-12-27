@@ -1,5 +1,5 @@
 /target
-/dist
+dist
 .vercel
 /.bin
 # Data asli investor. Jangan pernah masuk ke Git.

@@ -13,7 +13,7 @@ rustup toolchain install   # versi dan target dibaca dari rust-toolchain.toml
 
 if ! command -v trunk >/dev/null; then
   mkdir -p .bin
-  curl -sSfL "https://github.com/trunk-rs/trunk/releases/download/v${TRUNK_VERSION}/trunk-x86_64-unknown-linux-gnu.tar.gz" | tar xz -C .bin
+  curl -sSfL "https://github.com/trunk-rs/trunk/releases/download/v${TRUNK_VERSION}/trunk-x86_64-unknown-linux-musl.tar.gz" | tar xz -C .bin
 fi
 
 # Angka yang tidak cocok dengan aturan menggagalkan build, jadi tidak pernah tayang.

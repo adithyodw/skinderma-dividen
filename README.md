@@ -10,12 +10,14 @@ Repo ini hanya berisi kode dan `data/contoh.json`, yang semua nama dan angkanya 
 2. `data/privat.json`, untuk di komputer sendiri. File ini diabaikan Git.
 3. `data/contoh.json`.
 
-Data ikut tertanam di hasil build, jadi situsnya harus terkunci: di Vercel, **Settings → Deployment Protection → Vercel Authentication → All Deployments**.
+Data ikut tertanam di hasil build, jadi siapa pun yang bisa membuka situsnya bisa membaca datanya. Akses situs diatur di Vercel: **Settings → Deployment Protection**. Mesin pencari diminta tidak mengindeksnya.
 
 ## Menambah laporan bulan baru
 
 1. Tambahkan bulan itu di bagian `laporan`, dan perbarui angka di `harapan` dari hitungan terpisah.
 2. Simpan JSON-nya ke variabel `DATA_DIVIDEN` di Vercel, lalu **Redeploy**.
+
+Proyek Vercel memakai `app` sebagai Root Directory, dan pengaturannya ada di `app/vercel.json`.
 
 Build menjalankan tes lebih dulu. Kalau angkanya tidak cocok dengan aturan dividen atau dengan `harapan`, build gagal dan versi lama tetap tayang.
 
